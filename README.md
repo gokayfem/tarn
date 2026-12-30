@@ -49,3 +49,25 @@ echo 'e0f3641948eb6f1393ac243a6fec27cd3b168c436b3890a2b3e0633115bb1ba8  build/Ta
 ## License
 
 Code, documentation, and images are available under the [MIT license](LICENSE).
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026tarn,
+  author       = {Gökay Aydoğan},
+  title        = {{Tarn}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/tarn}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/tarn}
+}
+```
+
+</details>
